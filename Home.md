@@ -1,4 +1,10 @@
 Welcome to the toronto.university wiki!
 
 * Feature list
-https://docs.google.com/document/d/1PoSLaoBB7fXTiHUNYeCufoYixhAKUf18PHSwym3xeyM/edit
+
+Feature to-do
+- Search course, get google doc link, where students can collaborate to take notes and work on past papers
+- Consume existing apis
+- Search past exam
+- Minimalist reader for campus publications
+
